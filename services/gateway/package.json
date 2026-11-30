@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@nightcell7/observability": "workspace:*",
-    "@profullstack/x402-gateway": "^0.18.3",
+    "@profullstack/x402-gateway": "^0.20.0",
     "zod": "^4.6.7"
   }
 }
