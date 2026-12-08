@@ -1780,3 +1780,15 @@ a {
   height: auto;
   margin: 10px 0;
 }
+
+/* ------------------------------------------------------ daily game signup */
+
+/* Honeypot for the pit.world daily-game form: off screen for people, still in
+   the DOM for bots that fill every field. */
+.daily-game__hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

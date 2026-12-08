@@ -9,6 +9,7 @@ import { CaptureGallery, heroCapture } from "./gallery";
 import { TrailerFilm, TrailerNotice } from "./trailer";
 import { AssetSheet, GameplayFrames, SHEET_SUMMARY } from "./art-pass";
 import { captureSrc } from "./_components/capture-src";
+import { DailyGameSignup } from "./_components/daily-game-signup";
 
 /**
  * Home page (PRD §20.3).
@@ -250,6 +251,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <DailyGameSignup />
     </>
   );
 }
