@@ -151,6 +151,17 @@ describe("header handling", () => {
     expect(securityHeaders(false)["strict-transport-security"]).toBeUndefined();
     expect(securityHeaders(false)["x-content-type-options"]).toBe("nosniff");
   });
+
+  it("never blocks the pit.world daily-game form with a CSP form-action", () => {
+    // The home page posts the daily-game signup to https://pit.world/subscribe.
+    // No CSP is sent today; if one is added, form-action must allow pit.world.
+    for (const production of [true, false]) {
+      const csp = securityHeaders(production)["content-security-policy"];
+      if (csp === undefined) continue;
+      const formAction = csp.split(";").find((d) => d.trim().startsWith("form-action"));
+      if (formAction) expect(formAction).toContain("https://pit.world");
+    }
+  });
 });
 
 describe("gateway-local paths", () => {
