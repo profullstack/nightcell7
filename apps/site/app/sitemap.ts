@@ -9,6 +9,7 @@ const ORIGIN = "https://nightcell7.com";
 const PATHS = [
   "/",
   "/episodes/false-dawn",
+  "/pricing",
   "/multiplayer",
   "/downloads",
   "/system-requirements",
