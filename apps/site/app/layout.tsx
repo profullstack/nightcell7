@@ -163,6 +163,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           builtIndieHref="https://built.indie.pit.world/p/nightcell-7?ref=badge"
           links={[
             { label: "Downloads", href: "/downloads" },
+            { label: "Pricing", href: "/pricing" },
             { label: "FAQ", href: "/faq" },
             { label: "Support", href: "/support" },
             { label: "Status", href: "/status" },
